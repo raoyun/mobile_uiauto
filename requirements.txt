@@ -1,0 +1,6 @@
+uiautomator2>=2.16.0
+setuptools>=80.0.0
+# weditor安装说明：在Windows上如果pip install weditor失败，请使用：
+# pip install git+https://github.com/openatx/weditor.git
+# uiautodev>=0.1.0  # 可选
+
